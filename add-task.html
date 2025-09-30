@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner | To-Do List</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="planner-page">
+  <div class="planner-container">
+    <h1 class="title">📚 My Study Planner</h1>
+
+    <!-- Progress Bar -->
+    <div id="progressContainer">
+      <div id="progressBar">0%</div>
+    </div>
+
+    <!-- Input Section -->
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Enter your task..." />
+      <input type="date" id="taskDeadline" />
+      <label><input type="checkbox" id="importantCheck" /> ⭐ Important</label>
+      <button id="addBtn">➕ Add Task</button>
+    </div>
+
+    <!-- Calendar & Reset -->
+    <div class="calendar-reset">
+      <input type="date" id="viewDate" />
+      <button id="resetBtn">🗑 Reset Day</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="taskList" class="task-list"></ul>
+
+    <!-- Task Counter -->
+    <p id="taskCounter">Total Tasks: 0 | Completed: 0</p>
+
+    <!-- Undo Toast -->
+    <div id="undoToast">Task deleted! Click here to undo.</div>
+  </div>
+
+  <script src="planner.js"></script>
+</body>
+</html>
